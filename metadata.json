@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Analyzer – Smart Candidate Matching System",
+  "description": "Analyze multiple resumes, compare candidates, and find the best match for your job using AI and ATS scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
